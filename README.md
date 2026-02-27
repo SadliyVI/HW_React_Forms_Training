@@ -2,11 +2,12 @@
 
 ## Учет тренировок (React + Vite)
 
-[![Deploy to GitHub Pages](https://github.com/SadliyVI/HW_React_Forms_Trainin/actions/workflows/main.yml/badge.svg)](https://github.com/SadliyVI/HW_React_Forms_Trainin/actions/workflows/main.yml)
+[![Deploy to GitHub Pages](https://github.com/SadliyVI/HW_React_Forms_Training/actions/workflows/main.yml/badge.svg)](https://github.com/SadliyVI/HW_React_Forms_Training/actions/workflows/main.yml)
 
 Небольшое приложение для учёта тренировок/прогулок за неделю:
 
-- добавление записи (дата + км);
+- добавление записи (дата + расстояние);
+- дата автоматически подставляется текущая;
 - сортировка по дате (новые даты — сверху);
 - если дата уже существует — километры суммируются;
 - удаление строки;
@@ -14,6 +15,6 @@
 
 ## Онлайн-демонстрация
 
-![alt text](public/demo.jpg)
+./public/demo.jpg
 
 <https://sadliyvi.github.io/HW_React_Forms_Trainin>
