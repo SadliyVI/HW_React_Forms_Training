@@ -15,6 +15,6 @@
 
 ## Онлайн-демонстрация
 
-./public/demo.jpg
+![alt text](public/demo.jpg)
 
-<https://sadliyvi.github.io/HW_React_Forms_Trainin>
+<https://sadliyvi.github.io/HW_React_Forms_Training>
